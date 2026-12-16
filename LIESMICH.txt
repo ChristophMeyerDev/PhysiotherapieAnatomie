@@ -1,9 +1,0 @@
-GitHub-Upload (verschlüsselte App)
-===================================
-Diese Dateien kommen in dein GitHub-Repo (neues, leeres Repo empfohlen):
-  index.html, sw.js, manifest.webmanifest, icon-*.png, Ordner fonts/
-Dazu kommt DEINE Datei app.enc (erzeugt mit Verschluesseln.html und deinem Passwort).
-
-NICHT hochladen:
-  NICHT-hochladen_app-klartext.html  (unverschlüsselte App)
-  Verschluesseln.html                (Werkzeug, nur lokal benutzen)
